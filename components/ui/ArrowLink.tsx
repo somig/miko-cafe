@@ -8,7 +8,7 @@ interface ArrowLinkProps {
 }
 
 export function ArrowLink({ href, children, className = "", dark = false }: ArrowLinkProps) {
-  const colorClass = dark ? "text-[#03090D] border-[#03090D]" : "text-white border-white/25";
+  const colorClass = dark ? "text-[#2B1B12] border-[#2B1B12]" : "text-white border-white/25";
   return (
     <Link
       href={href}

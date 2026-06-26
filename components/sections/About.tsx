@@ -5,20 +5,20 @@ export function About() {
   return (
     <section id="about" className="flex flex-col md:flex-row h-full">
       {/* Text half */}
-      <div className="flex-1 flex flex-col justify-center px-8 md:px-16 py-20 md:py-32 bg-[#F8F2E5]">
+      <div className="flex-1 flex flex-col justify-center px-8 md:px-16 py-20 md:py-32 bg-[#FAF3E8]">
         <Reveal>
-          <p className="overline text-[#03090D]/50 mb-8">О нас</p>
+          <p className="overline text-[#2B1B12]/50 mb-8">О нас</p>
         </Reveal>
         <Reveal delay={80}>
           <h2
-            className="display text-[#03090D] mb-10"
+            className="display text-[#2B1B12] mb-10"
             style={{ fontSize: "clamp(2.25rem, 5vw, 3.5rem)" }}
           >
             Тепло, вкус<br />и семья
           </h2>
         </Reveal>
         <Reveal delay={160}>
-          <p className="text-[#03090D]/70 text-sm leading-relaxed max-w-xs mb-10">
+          <p className="text-[#2B1B12]/70 text-sm leading-relaxed max-w-xs mb-10">
             Мы создали MIKO как место, куда хочется возвращаться. Настоящая еда,
             уютная атмосфера и забота о каждой семье — с 2017 года в Астане.
           </p>

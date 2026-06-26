@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  /* MIKO Cafe — cafe-warm palette */
-  --color-parchment:    #F8F2E5;
+  /* MIKO Cafe — warm claymation palette (revised) */
+  --color-parchment:    #FAF3E8;
   --color-surface:      #FFFFFF;
-  --color-ink:          #03090D;
+  --color-ink:          #2B1B12;
   --color-terracotta:   #C2644F;
   --color-sage:         #779580;
   --color-taupe:        #D3CFC5;
@@ -14,17 +14,20 @@
   --color-brand-ink:    #D13A22;
 
   /* Semantic aliases */
-  --color-background:   #F8F2E5;
-  --color-text:         #03090D;
+  --color-background:   #FAF3E8;
+  --color-text:         #2B1B12;
   --color-accent:       #FB472F;
 
   /* Font */
   --font-sans: "DM Sans", system-ui, sans-serif;
 
-  /* Radius */
-  --radius-btn:  3px;
-  --radius-pill: 6px;
-  --radius-card: 12px;
+  /* Radius — softer, claymation-friendly */
+  --radius-btn:  10px;
+  --radius-pill: 14px;
+  --radius-card: 22px;
+
+  /* Spring-ish easing for motion */
+  --ease-clay: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 :root {
@@ -40,12 +43,11 @@ body {
   font-weight: 400;
 }
 
-/* Display headings — cinematic tight leading */
+/* Display headings — soft, mixed-case, warm */
 .display {
-  font-weight: 400;
-  line-height: 0.92;
-  letter-spacing: 0.025em;
-  text-transform: uppercase;
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.01em;
 }
 
 .overline {

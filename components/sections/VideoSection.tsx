@@ -28,14 +28,14 @@ export function VideoSection({
       <div className="absolute inset-0">
         {/* Fallback gradient — BEHIND the video */}
         <div
-          className="absolute inset-0 bg-gradient-to-br from-[#1a0f08] via-[#2d1810] to-[#03090D]"
+          className="absolute inset-0 bg-gradient-to-br from-[#1a0f08] via-[#2d1810] to-[#2B1B12]"
           aria-hidden="true"
         />
         {/* Video */}
         <VideoLoop src={src} className="absolute inset-0 w-full h-full" />
         {/* Legibility gradient — dark at the bottom where text sits */}
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#03090D]/80 via-[#03090D]/10 to-transparent"
+          className="absolute inset-0 bg-gradient-to-t from-[#2B1B12]/80 via-[#2B1B12]/10 to-transparent"
           aria-hidden="true"
         />
       </div>

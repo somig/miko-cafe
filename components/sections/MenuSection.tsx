@@ -9,7 +9,7 @@ const categories = [
     desc: "Омлеты, каши, авокадо-тосты, блинчики и свежий сок — идеальное начало дня.",
     emoji: null,
     bg: "#FB472F",
-    text: "#F8F2E5",
+    text: "#FAF3E8",
   },
   {
     id: "lunch",
@@ -17,8 +17,8 @@ const categories = [
     kz: "Түскі / Кешкі ас",
     desc: "Горячие блюда, супы, паста и гриль — сытный обед для всей семьи.",
     emoji: null,
-    bg: "#03090D",
-    text: "#F8F2E5",
+    bg: "#2B1B12",
+    text: "#FAF3E8",
   },
   {
     id: "kids",
@@ -27,7 +27,7 @@ const categories = [
     desc: "Специальные блюда для маленьких гостей: мини-бургеры, паста и сок.",
     emoji: null,
     bg: "#779580",
-    text: "#F8F2E5",
+    text: "#FAF3E8",
   },
   {
     id: "drinks",
@@ -36,19 +36,19 @@ const categories = [
     desc: "Авторские лимонады, свежевыжатые соки, торты и выпечка.",
     emoji: null,
     bg: "#D3CFC5",
-    text: "#03090D",
+    text: "#2B1B12",
   },
 ];
 
 export function MenuSection() {
   return (
-    <section id="menu" className="bg-[#F8F2E5] py-20 md:py-32 px-6 md:px-16 h-full overflow-y-auto">
+    <section id="menu" className="bg-[#FAF3E8] py-24 px-6 md:px-16 h-full overflow-y-auto flex flex-col justify-center">
       <Reveal>
-        <div className="flex items-end justify-between mb-14 flex-wrap gap-6">
+        <div className="flex items-end justify-between mb-10 flex-wrap gap-6">
           <div>
-            <p className="overline text-[#03090D]/50 mb-4">Мәзір / Меню</p>
+            <p className="overline text-[#2B1B12]/50 mb-4">Мәзір / Меню</p>
             <h2
-              className="display text-[#03090D]"
+              className="display text-[#2B1B12]"
               style={{ fontSize: "clamp(2rem, 4.5vw, 3rem)" }}
             >
               Вкусно<br />для каждого
@@ -65,7 +65,7 @@ export function MenuSection() {
         {categories.map((cat, i) => (
           <Reveal key={cat.id} delay={i * 80}>
             <div
-              className="rounded-[12px] overflow-hidden p-10 flex flex-col gap-4 min-h-[260px] justify-between cursor-pointer group"
+              className="rounded-[22px] overflow-hidden p-10 flex flex-col gap-4 min-h-[260px] justify-between cursor-pointer group"
               style={{ background: cat.bg, color: cat.text }}
             >
               <div>

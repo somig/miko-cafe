@@ -19,8 +19,8 @@ export function Reveal({ children, delay = 0, className = "" }: RevealProps) {
     if (prefersReduced) return;
 
     el.style.opacity = "0";
-    el.style.transform = "translateY(32px)";
-    el.style.transition = `opacity 700ms cubic-bezier(0.16,1,0.3,1) ${delay}ms, transform 700ms cubic-bezier(0.16,1,0.3,1) ${delay}ms`;
+    el.style.transform = "translateY(28px)";
+    el.style.transition = `opacity 600ms ease-out ${delay}ms, transform 760ms cubic-bezier(0.34,1.56,0.64,1) ${delay}ms`;
 
     const observer = new IntersectionObserver(
       ([entry]) => {

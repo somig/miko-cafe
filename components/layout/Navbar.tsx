@@ -25,15 +25,15 @@ export function Navbar() {
   const pillBase =
     "fixed top-4 left-1/2 -translate-x-1/2 z-50 flex items-center justify-between gap-6 px-5 py-3 transition-all duration-400";
   const pillBg = scrolled
-    ? "bg-[#F8F2E5] border border-[#D3CFC5] shadow-sm"
-    : "bg-[rgba(3,9,13,0.06)] border border-white/8 backdrop-blur-[8px]";
-  const textColor = scrolled ? "text-[#03090D]" : "text-white";
-  const btnBorder = scrolled ? "border-[#03090D] text-[#03090D]" : "border-white/25 text-white";
+    ? "bg-[#FAF3E8] border border-[#D3CFC5] shadow-sm"
+    : "bg-[rgba(43,27,18,0.06)] border border-white/8 backdrop-blur-[8px]";
+  const textColor = scrolled ? "text-[#2B1B12]" : "text-white";
+  const btnBorder = scrolled ? "border-[#2B1B12] text-[#2B1B12]" : "border-white/25 text-white";
 
   return (
     <>
       <nav
-        className={`${pillBase} ${pillBg} rounded-[6px] w-[calc(100%-32px)] max-w-3xl`}
+        className={`${pillBase} ${pillBg} rounded-[14px] w-[calc(100%-32px)] max-w-3xl`}
         aria-label="Основная навигация"
       >
         {/* Book Now */}
@@ -74,7 +74,7 @@ export function Navbar() {
       {open && (
         <div
           id="mobile-menu"
-          className="fixed inset-0 z-40 bg-[#03090D] flex flex-col items-center justify-center gap-8"
+          className="fixed inset-0 z-40 bg-[#2B1B12] flex flex-col items-center justify-center gap-8"
         >
           {navLinks.map((l) => (
             <Link

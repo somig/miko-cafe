@@ -15,7 +15,7 @@ export function FullBleed() {
         sizes="100vw"
       />
       {/* Fallback gradient */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#C2644F]/80 via-[#2d1810] to-[#03090D]" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#C2644F]/80 via-[#2d1810] to-[#2B1B12]" />
     </div>
   );
 }

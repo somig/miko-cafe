@@ -15,14 +15,14 @@ export function Hero() {
       <div className="absolute inset-0">
         {/* Fallback gradient — sits BEHIND the video, shows only if it fails */}
         <div
-          className="absolute inset-0 bg-gradient-to-br from-[#1a0f08] via-[#2d1810] to-[#03090D]"
+          className="absolute inset-0 bg-gradient-to-br from-[#1a0f08] via-[#2d1810] to-[#2B1B12]"
           aria-hidden="true"
         />
         {/* Video background */}
         <VideoLoop src="/video/hero.mp4" className="absolute inset-0 w-full h-full" />
         {/* Legibility gradient — dark only at the bottom where text sits */}
         <div
-          className="absolute inset-0 bg-gradient-to-t from-[#03090D]/80 via-[#03090D]/15 to-[#03090D]/10"
+          className="absolute inset-0 bg-gradient-to-t from-[#2B1B12]/80 via-[#2B1B12]/15 to-[#2B1B12]/10"
           aria-hidden="true"
         />
       </div>
