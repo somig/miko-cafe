@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
+@theme {
+  /* MIKO Cafe — cafe-warm palette */
+  --color-parchment:    #F8F2E5;
+  --color-surface:      #FFFFFF;
+  --color-ink:          #03090D;
+  --color-terracotta:   #C2644F;
+  --color-sage:         #779580;
+  --color-taupe:        #D3CFC5;
+
+  /* MIKO brand red (sampled from logo @miko_kafe_astana) */
+  --color-brand:        #FB472F;
+  --color-brand-ink:    #D13A22;
+
+  /* Semantic aliases */
+  --color-background:   #F8F2E5;
+  --color-text:         #03090D;
+  --color-accent:       #FB472F;
+
+  /* Font */
+  --font-sans: "DM Sans", system-ui, sans-serif;
+
+  /* Radius */
+  --radius-btn:  3px;
+  --radius-pill: 6px;
+  --radius-card: 12px;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Display headings — cinematic tight leading */
+.display {
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.overline {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Fullpage: direct DOM children of each slide fill 100vh.
+   !important overrides Tailwind's min-h-* utilities. */
+.fullpage-slide > section,
+.fullpage-slide > div {
+  flex: 1 !important;
+  min-height: 0 !important;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
